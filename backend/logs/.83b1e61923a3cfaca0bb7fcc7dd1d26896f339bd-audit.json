@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\New development\\USAProject\\BookEasy_withLayout\\backend\\logs\\.83b1e61923a3cfaca0bb7fcc7dd1d26896f339bd-audit.json",
+    "files": [
+        {
+            "date": 1762148897549,
+            "name": "D:\\New development\\USAProject\\BookEasy_withLayout\\backend\\logs\\frontend-error-2025-11-03.log",
+            "hash": "02d9a3d2b9f6af84ffc30c8434b32c17957eb44b8df95765ea519b944f2cdaf3"
+        },
+        {
+            "date": 1762755085872,
+            "name": "D:\\New development\\USAProject\\BookEasy_withLayout\\backend\\logs\\frontend-error-2025-11-10.log",
+            "hash": "2561a66d9f1a9123818fc4c0ceed51ead916b902d0e429979a8ba15af96cdb61"
+        }
+    ],
+    "hashType": "sha256"
+}

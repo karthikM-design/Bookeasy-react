@@ -1,0 +1,50 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\.2d77ff11c03ed48ffd0d5444f912caaf0edca708-audit.json",
+    "files": [
+        {
+            "date": 1761106228715,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-22.log",
+            "hash": "681dc43664750734097c9234ce1ef43749ae4e2f99f4f23edc759c28a70260e4"
+        },
+        {
+            "date": 1761302333400,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-24.log",
+            "hash": "7c7e0d803cedc7e661a0569da38e95a1c5c1dbc17666402807b7659f15c5ba14"
+        },
+        {
+            "date": 1761538588559,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-27.log",
+            "hash": "e40aaa8f010646711f0b0bbda4a1807d386a3921858f00394fabac2bd34c7591"
+        },
+        {
+            "date": 1761624163820,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-28.log",
+            "hash": "f868d6534f122bfc5be19af0f572e1d67e1bd32948801ca253bc88e63a37757e"
+        },
+        {
+            "date": 1761713399192,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-29.log",
+            "hash": "a0f7fc481a457ab981fa512fe2bc626b29e7e93c00a27b9fb26fc549e4d14902"
+        },
+        {
+            "date": 1761804171504,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-30.log",
+            "hash": "f14ee95d9802e9aa5664a9b855723d36b42dae493ed44fb014b8616a6f78e930"
+        },
+        {
+            "date": 1761886941309,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-10-31.log",
+            "hash": "5e6b8aad23d55a3cbae5f4b39c558502ba05af93c10f1a7594a24dc5d667706d"
+        },
+        {
+            "date": 1762143241285,
+            "name": "D:\\Projects\\React_Projects\\BookEasy_new_next_Js_13-10-2025\\backend\\logs\\backend-error-2025-11-03.log",
+            "hash": "4fb7e6aba175793b5ff6c969a924f08edbc49533d201f778a4d9fe9c1ad216ff"
+        }
+    ],
+    "hashType": "sha256"
+}

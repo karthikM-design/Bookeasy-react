@@ -1,0 +1,33 @@
+-- CreateTable
+CREATE TABLE "public"."M_UserMaster" (
+    "UserId" SERIAL NOT NULL,
+    "EmpCode" VARCHAR(10),
+    "EmpName" VARCHAR(100),
+    "Password" VARCHAR(1000),
+    "MobileNo" VARCHAR(15),
+    "RoleId" INTEGER,
+    "PasswordDate" TIMESTAMP(3),
+    "ReportingTo" VARCHAR(10),
+    "CompanyId" VARCHAR(10),
+    "Region" INTEGER,
+    "IsActive" INTEGER,
+    "CreatedDate" TIMESTAMP(3),
+    "CreatedBy" VARCHAR(10),
+    "ModifiedDate" TIMESTAMP(3),
+    "ModifiedBy" VARCHAR(10),
+    "TypeId" INTEGER,
+    "LocationCode" VARCHAR(20),
+    "BuildingCode" VARCHAR(20),
+    "IsCorporate" BOOLEAN,
+    "Extension" VARCHAR(50),
+    "Office" VARCHAR(50),
+    "CompanyCode" VARCHAR(50),
+    "PlantCode" VARCHAR(50),
+    "AirportCode" VARCHAR(20),
+    "Email" VARCHAR(250),
+    "IsApprove" BOOLEAN,
+    "MultiBooking" BOOLEAN,
+    "ISForgetPassword" BOOLEAN,
+
+    CONSTRAINT "M_UserMaster_pkey" PRIMARY KEY ("UserId")
+);

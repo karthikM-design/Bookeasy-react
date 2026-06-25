@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\New development\\USAProject\\BookEasy\\backend\\logs\\.8a5123ad758fba65fabee9a90628c8ba71660d2b-audit.json",
+    "files": [
+        {
+            "date": 1759211408248,
+            "name": "D:\\New development\\USAProject\\BookEasy\\backend\\logs\\backend-error-2025-09-30.log",
+            "hash": "aa935c6669e9bf98107e5a19cdb9877abd9eda9e95c948bbb7c4808f512b9b4e"
+        }
+    ],
+    "hashType": "sha256"
+}

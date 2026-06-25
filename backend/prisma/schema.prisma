@@ -1,0 +1,84 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x"]
+// output   = "../node_modules/@prisma/client" 
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+
+model M_RoleMaster {
+  RoleId       Int      @id @default(autoincrement())
+  RoleCode     String   @db.VarChar(50)
+  RoleName     String   @db.VarChar(200) @unique
+  IsActive     Int
+  CreatedDate  DateTime @default(now())
+  CreatedBy    String   @db.VarChar(10)
+  ModifiedDate DateTime?
+  ModifiedBy   String?  @db.VarChar(10)
+}
+model M_UserMaster {
+  UserId           Int      @id @default(autoincrement())
+  EmpCode          String?  @db.VarChar(10)  @unique
+  EmpName          String?  @db.VarChar(100)
+  Password         String?  @db.VarChar(1000)
+  MobileNo         String?  @db.VarChar(15)
+  RoleId           Int?
+  PasswordDate     DateTime?
+  ReportingTo      String?  @db.VarChar(10)
+  CompanyId        String?  @db.VarChar(10)
+  Region           Int?
+  IsActive         Int?
+  CreatedDate      DateTime?
+  CreatedBy        String?  @db.VarChar(10)
+  ModifiedDate     DateTime?
+  ModifiedBy       String?  @db.VarChar(10)
+  TypeId           Int?
+  LocationCode     String?  @db.VarChar(20)
+  BuildingCode     String?  @db.VarChar(20)
+  IsCorporate      Boolean?
+  Extension        String?  @db.VarChar(50)
+  Office           String?  @db.VarChar(50)
+  CompanyCode      String?  @db.VarChar(50)
+  PlantCode        String?  @db.VarChar(50)
+  AirportCode      String?  @db.VarChar(20)
+  Email            String?  @db.VarChar(250)
+  IsApprove        Boolean?
+  MultiBooking     Boolean?
+  ISForgetPassword Boolean?
+}
+
+model M_CompanyMaster {
+  Id       Int      @id @default(autoincrement())
+  CompanyCode     String   @db.VarChar(50) @unique
+  CompanyName     String   @db.VarChar(200) @unique
+  IsActive     Int
+  CreatedDate  DateTime @default(now())
+  CreatedBy    String   @db.VarChar(10)
+  ModifiedDate DateTime?
+  ModifiedBy   String?  @db.VarChar(10)
+   Plants        M_PlantMaster[] @relation("CompanyToPlants")
+}
+
+model M_PlantMaster {
+  Id           Int      @id @default(autoincrement())
+  CompanyCode  String   @db.VarChar(100)
+  PlantCode    String   @db.VarChar(50)  @unique
+  PlantName    String?  @db.VarChar(200)  @unique
+  TypeId       Int
+  IsActive     Int
+  CreatedDate  DateTime @default(now())
+  CreatedBy    String   @db.VarChar(50)
+  ModifiedDate DateTime?
+  ModifiedBy   String?  @db.VarChar(50)
+  Company       M_CompanyMaster @relation("CompanyToPlants", fields: [CompanyCode], references: [CompanyCode])
+}

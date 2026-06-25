@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "compounds": [
+      {
+        "name": "Run Full Stack",
+        "configurations": ["Debug Backend", "Debug Frontend"]
+      }
+    ],
+    "configurations": [
+      {
+        "type": "node",
+        "request": "launch",
+        "name": "Debug Backend",
+        "skipFiles": ["<node_internals>/**"],
+        "program": "${workspaceFolder}/backend/src/app.js",
+        "runtimeArgs": ["--inspect=9229"],
+        "env": {
+          "NODE_ENV": "development"
+        },
+        "console": "integratedTerminal",
+        "cwd": "${workspaceFolder}/backend"
+      },
+      {
+        "type": "node-terminal",
+        "request": "launch",
+        "name": "Debug Frontend",
+        "command": "npm run dev",
+        "cwd": "${workspaceFolder}/frontend"
+      }
+    ]
+  }
+  
